@@ -17,9 +17,9 @@
 
 🎓 Currently pursuing **MCA**  
 📊 Learning **Data Analytics**  
-🤖 Exploring **Machine Learning & Generative AI**
+🤖 Exploring **Generative AI**
 ✨ Interested in **Prompt Engineering & AI Applications** 
-💻 Passionate about **Web Development & Programming**  
+💻 Passionate about **Data Analysis**  
 🌱 Always learning something new  
 ✨ Love turning ideas into useful projects
 
@@ -37,7 +37,7 @@
 
 <br><br>
 
-### 📊 Data Analytics & Machine Learning
+### 📊 Data Analytics 
 
 <img src="https://img.shields.io/badge/Python-F7C6D9?style=for-the-badge&logo=python&logoColor=7A3E5D" />
 <img src="https://img.shields.io/badge/Pandas-F7C6D9?style=for-the-badge&logo=pandas&logoColor=7A3E5D" />
@@ -135,7 +135,7 @@ Power BI • Excel • SQL • Python • Pandas • Data Visualization
            ↓
        📊 Power BI
            ↓
-    🤖 Machine Learning
+    🤖 Generative AI
            ↓
        🧠 AI & Analytics
            ↓
@@ -154,7 +154,6 @@ Power BI • Excel • SQL • Python • Pandas • Data Visualization
 | ------------------- | ----------------------------------- |
 | 📊 Data Analytics   | Excel • SQL • Power BI              |
 | 🐍 Python           | Pandas • NumPy • Data Visualization |
-| 🤖 Machine Learning | Scikit-learn • Predictive Modeling  |
 | 🗄️ Databases       | MySQL • MicrosoftSQL                 |       |
 | 💻 Development      | HTML • CSS • JavaScript • PHP       |
 |✨ Generative AI	LLMs | AI Applications • AI Tools          |

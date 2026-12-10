@@ -44,7 +44,6 @@
 <img src="https://img.shields.io/badge/NumPy-F7C6D9?style=for-the-badge&logo=numpy&logoColor=7A3E5D" />
 <img src="https://img.shields.io/badge/Power%20BI-F7C6D9?style=for-the-badge&logo=powerbi&logoColor=7A3E5D" />
 <img src="https://img.shields.io/badge/Excel-F7C6D9?style=for-the-badge&logo=microsoftexcel&logoColor=7A3E5D" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7C6D9?style=for-the-badge&logo=scikitlearn&logoColor=7A3E5D" />
 
 <br><br>
 
